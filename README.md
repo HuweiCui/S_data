@@ -1,1 +1,1 @@
-Food consumption data and crop yield data under different scenarios
+The above presents the food consumption data under different scenarios for 2024, 2030, and 2050 (Food consumption), the relevant data for feasibility analysis (Feasibility analysis), and the product transfer data for 2024 in the nitrogen flow model (Trade data).
